@@ -7,7 +7,7 @@ require (
 	github.com/golang/geo v0.0.0-20230421003525-6adc56603217
 	github.com/pkg/errors v0.9.1
 	go.opencensus.io v0.24.0
-	go.viam.com/rdk v1.17.0
+	go.viam.com/rdk v1.18.0
 	go.viam.com/test v1.2.5
 )
 
